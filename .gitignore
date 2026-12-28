@@ -1,0 +1,4 @@
+workspace/*
+!workspace/.gitkeep
+.gordian_score
+*.tmp
